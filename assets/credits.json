@@ -1,0 +1,117 @@
+[
+  {
+    "slug": "wat-arun-sunset",
+    "file": "assets/wat-arun-sunset.jpg",
+    "title": "Sunset at Wat Arun, Bangkok (2026) - IMG 01",
+    "artist": "Chainwit.",
+    "license": "CC BY",
+    "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/203531060"
+  },
+  {
+    "slug": "bangkok-dusk",
+    "file": "assets/bangkok-dusk.jpg",
+    "title": "<div class='fn'> Last Light</div>",
+    "artist": "Samagorn Boonnum",
+    "license": "CC BY-SA",
+    "source": "https://commons.wikimedia.org/w/index.php?curid=71406061"
+  },
+  {
+    "slug": "muay-thai",
+    "file": "assets/muay-thai.jpg",
+    "title": "<div class='fn'> Muay Thai Fight Us Vs Burma</div>",
+    "artist": "Gerrit Phil Baumann",
+    "license": "CC BY",
+    "source": "https://commons.wikimedia.org/w/index.php?curid=76038228"
+  },
+  {
+    "slug": "oldtown-night",
+    "file": "assets/oldtown-night.jpg",
+    "title": "File:Cinatown (Unsplash).jpg",
+    "artist": "Unsplash / Wikimedia Commons",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cinatown_(Unsplash).jpg"
+  },
+  {
+    "title": "A roof of a building at the Grand Palace, Bangkok, sunrise, 2017.jpg",
+    "artist": "Bjørn Erik Pedersen",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:A_roof_of_a_building_at_the_Grand_Palace,_Bangkok,_sunrise,_2017.jpg",
+    "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/A_roof_of_a_building_at_the_Grand_Palace%2C_Bangkok%2C_sunrise%2C_2017.jpg/1920px-A_roof_of_a_building_at_the_Grand_Palace%2C_Bangkok%2C_sunrise%2C_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 5813,
+    "h": 3865,
+    "file": "assets/grand-palace.jpg",
+    "slug": "grand-palace"
+  },
+  {
+    "slug": "chatuchak",
+    "file": "assets/chatuchak.jpg",
+    "title": "Chatuchak Weekend Market",
+    "artist": "Wikimedia Commons contributor",
+    "license": "CC BY-SA / Public Domain via Wikipedia",
+    "source": "https://en.wikipedia.org/wiki/Chatuchak_Weekend_Market",
+    "w": 3776,
+    "h": 2520
+  },
+  {
+    "slug": "chao-phraya",
+    "file": "assets/chao-phraya.jpg",
+    "title": "Chao Phraya River",
+    "artist": "Wikimedia Commons contributor",
+    "license": "CC BY-SA / Public Domain via Wikipedia",
+    "source": "https://en.wikipedia.org/wiki/Chao_Phraya_River",
+    "w": 7066,
+    "h": 3974
+  },
+  {
+    "title": "Wat Arun At Night (87462663).jpeg",
+    "artist": "Mark Fischer",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Wat_Arun_At_Night_(87462663).jpeg",
+    "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Wat_Arun_At_Night_%2887462663%29.jpeg/1920px-Wat_Arun_At_Night_%2887462663%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 2048,
+    "h": 1360,
+    "file": "assets/chao-phraya-night.jpg",
+    "slug": "chao-phraya-night"
+  },
+  {
+    "title": "Bangkok Skytrain BTS 3.jpg",
+    "artist": "kallerna",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bangkok_Skytrain_BTS_3.jpg",
+    "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Bangkok_Skytrain_BTS_3.jpg/1920px-Bangkok_Skytrain_BTS_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 4100,
+    "h": 2700,
+    "file": "assets/bts-siam.jpg",
+    "slug": "bts-siam"
+  },
+  {
+    "slug": "maeklong",
+    "file": "assets/maeklong.jpg",
+    "title": "Maeklong Railway",
+    "artist": "Wikimedia Commons contributor",
+    "license": "CC BY-SA / Public Domain via Wikipedia",
+    "source": "https://en.wikipedia.org/wiki/Maeklong_Railway",
+    "w": 4789,
+    "h": 3193
+  },
+  {
+    "slug": "floating-market",
+    "file": "assets/floating-market.jpg",
+    "title": "Damnoen Saduak Floating Market",
+    "artist": "Wikimedia Commons contributor",
+    "license": "CC BY-SA / Public Domain via Wikipedia",
+    "source": "https://en.wikipedia.org/wiki/Damnoen_Saduak_Floating_Market",
+    "w": 3264,
+    "h": 2448
+  },
+  {
+    "slug": "lumphini",
+    "file": "assets/lumphini.jpg",
+    "title": "Lumphini Park",
+    "artist": "Wikimedia Commons contributor",
+    "license": "CC BY-SA / Public Domain via Wikipedia",
+    "source": "https://en.wikipedia.org/wiki/Lumphini_Park",
+    "w": 1362,
+    "h": 920
+  }
+]
